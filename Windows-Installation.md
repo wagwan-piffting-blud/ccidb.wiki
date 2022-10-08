@@ -14,27 +14,13 @@ Once downloaded, run it and click "Next". Choose a location to install to (in th
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708055-c0b51881-0aef-4a2d-8f69-a0ac04d823a7.png)
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708053-3e83035e-88fa-4b80-8bd6-6275b5e7aa48.png)
 
-Now, we need to make some changes to our `PHP.ini` and `httpd.conf` files to allow CCIDB to work at maximum efficiency.
-
-Navigate to the WAPP directory (for example, `C:\Users\username\Documents\wapp`), then the `apache2` folder, then the `conf` folder. Open the file named `httpd.conf` with a text editor and add the following line to the very end of it:
-
-`LoadModule speling_module modules/mod_speling.so`
-
-Next, navigate back to the main WAPP directory, then the `php` folder. Open php.ini with a text editor and add the following lines to the end of the file:
-
-```
-extension=fileinfo
-post_max_size = 100M
-memory_limit = 1G
-```
-
-Now it is time to add the CCIDB source to the `htdocs` directory. 
-
-You can download the source a number of ways, but the easiest is by downloading it as a ZIP from GitHub directly. See image below.
+Now it is time to download the source code for CCIDB. Make sure you download and save it to a folder named "ccidb_source" in the main WAPP directory!
 
 ![Download ZIP button](https://user-images.githubusercontent.com/68403205/194708028-e4509db3-b5d6-4a45-9f2d-45e19d1bb99e.png)
 
-Next, navigate to the main WAPP directory, then `apache2`, then `htdocs`. Delete EVERYTHING that is in there (there are some default files that are generated on install, you do not need these) and replace it with the source code of CCIDB you just downloaded. Before we can launch the server, we need to change out the credentials we will use for accessing the databases for the first time and subsequent times. Open the folder `requires` in `htdocs`, then open the `database.php` file with a text editor. Change the top 2 lines to be what you want, and the 3rd line to be what you specified as the root password earlier in the WAPP installer (you wrote it down, right?).
+Now, download and run [this convenience batch script](https://github.com/wagwan-piffting-blud/ccidb/blob/main/wapp.bat) to take care of some necessary tasks.
+
+We now need to change out the credentials we will use for accessing the databases for the first time and subsequent times. Open the folder `requires` in `htdocs`, then open the `database.php` file with a text editor. Change the top 2 lines to be what you want, and the 3rd line to be what you specified as the root password earlier in the WAPP installer (you wrote it down, right?).
 
 ```
 $_SESSION['postgres_username'] = 	  'YOUR_USERNAME_HERE'; //This should be a username you will ONLY use in case of database emergencies.
