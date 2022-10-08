@@ -1,20 +1,16 @@
 # Windows Installation
 ---
-We will start by visiting [Bitnami's WAPP installer page](https://bitnami.com/stack/wapp/installer). Once there, click on the orange download link, then click "No thanks, just take me to the download". The installer will then download.
+We will start by visiting [Bitnami's WAPP installer page](https://bitnami.com/stack/wapp/installer). Once there, click on the orange download link for the latest version, and then the installer will download.
 
 ![Screenshot_23](https://user-images.githubusercontent.com/68403205/194708248-38257399-0cb4-4c9b-a2ec-dfb9f6e873d8.png)
-![Screenshot_24](https://user-images.githubusercontent.com/68403205/194708247-aad454a8-7a96-4108-8b07-4c5ddec08c8e.png)
 ![Screenshot_25](https://user-images.githubusercontent.com/68403205/194708246-f827fe89-ee4b-45b3-88a0-480ec2a1c871.png)
 
-Once downloaded, run it and click "Next". Make sure to uncheck ALL the options on the "Select Components" screen, as these are not needed and simply clutter your hard drive. Choose a location to install to (in this case I used `C:\Users\username\Documents\wapp`), then choose a PostgreSQL root password. **MAKE SURE TO WRITE THIS PASSWORD DOWN, YOU WILL NEED IT LATER!** Next, uncheck "Launch wappstack in the cloud with Bitnami", and click next once more. The installation will take between 5-10 minutes depending on your machine's hardware. You may see a window asking you to allow Apache HTTP server through the Windows Firewall, please allow it. Once installation is complete, UNCHECK "Launch WAPP packaged by Bitnami", and close the installer by clicking "Finish".
+Once downloaded, run it and click "Next". Choose a location to install to (in this case I used `C:\Users\username\Documents\wapp`), then choose a PostgreSQL root password. **MAKE SURE TO WRITE THIS PASSWORD DOWN, YOU WILL NEED IT LATER!** Next, UNCHECK "Launch wappstack in the cloud with Bitnami", and click next once more. The installation will take between 5-10 minutes depending on your machine's hardware. You may see a window asking you to allow Apache HTTP server through the Windows Firewall, please allow it. Once installation is complete, UNCHECK "Launch WAPP packaged by Bitnami", and close the installer by clicking "Finish".
 
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708062-b19c154e-b664-4211-a095-27060b285bfe.png)
-![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708061-1926f243-4f53-4ffc-ae3c-083e99d6a3a5.png)
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708060-e43afa82-af87-4828-83b2-74de3b53a56b.png)
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708059-210e60e4-08dd-4694-a8b9-8837d41702fd.png)
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708058-6d94304a-3a58-42c3-90e3-de047a2550e3.png)
-![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708057-31184d1c-f65b-4621-9e0d-ef0bfdd0bb92.png)
-![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708056-86fb869f-b7b6-46cb-9e27-953954337113.png)
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708055-c0b51881-0aef-4a2d-8f69-a0ac04d823a7.png)
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708053-3e83035e-88fa-4b80-8bd6-6275b5e7aa48.png)
 
