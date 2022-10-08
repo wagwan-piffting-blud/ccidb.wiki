@@ -5,7 +5,7 @@ We will start by visiting [Bitnami's WAPP installer page](https://bitnami.com/st
 ![Screenshot_23](https://user-images.githubusercontent.com/68403205/194708248-38257399-0cb4-4c9b-a2ec-dfb9f6e873d8.png)
 ![Screenshot_25](https://user-images.githubusercontent.com/68403205/194708246-f827fe89-ee4b-45b3-88a0-480ec2a1c871.png)
 
-Once downloaded, run it and click "Next". Choose a location to install to (in this case I used `C:\Users\username\Documents\wapp`), then choose a PostgreSQL root password. **MAKE SURE TO WRITE THIS PASSWORD DOWN, YOU WILL NEED IT LATER!** Next, UNCHECK "Launch wappstack in the cloud with Bitnami", and click next once more. The installation will take between 5-10 minutes depending on your machine's hardware. You may see a window asking you to allow Apache HTTP server through the Windows Firewall, please allow it. Once installation is complete, UNCHECK "Launch WAPP packaged by Bitnami", and close the installer by clicking "Finish".
+Once downloaded, run it and click "Next". Choose a location to install to (in this case I used `C:\Users\(username)\Documents\wapp`), then choose a PostgreSQL root password. **MAKE SURE TO WRITE THIS PASSWORD DOWN, YOU WILL NEED IT LATER!** Next, UNCHECK "Launch wappstack in the cloud with Bitnami", and click next once more. The installation will take between 5-10 minutes depending on your machine's hardware. You may see a window asking you to allow Apache HTTP server through the Windows Firewall, please allow it. Once installation is complete, UNCHECK "Launch WAPP packaged by Bitnami", and close the installer by clicking "Finish".
 
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708062-b19c154e-b664-4211-a095-27060b285bfe.png)
 ![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708060-e43afa82-af87-4828-83b2-74de3b53a56b.png)
@@ -34,7 +34,7 @@ You can download the source a number of ways, but the easiest is by downloading 
 
 ![Download ZIP button](https://user-images.githubusercontent.com/68403205/194708028-e4509db3-b5d6-4a45-9f2d-45e19d1bb99e.png)
 
-Next, navigate to the main WAPP directory, then apache2, then htdocs. Delete EVERYTHING that is in there (there are some default files that are generated on install, you do not need these) and replace it with the source code of CCIDB you just downloaded. Before we can launch the server, we need to change out the credentials we will use for accessing the databases for the first time and subsequent times. Open the folder `requires` in `htdocs`, then open the `database.php` file with a text editor. Change the top 2 lines to be what you want, and the 3rd line to be what you specified as the root password earlier in the WAPP installer (you wrote it down, right?).
+Next, navigate to the main WAPP directory, then `apache2`, then `htdocs`. Delete EVERYTHING that is in there (there are some default files that are generated on install, you do not need these) and replace it with the source code of CCIDB you just downloaded. Before we can launch the server, we need to change out the credentials we will use for accessing the databases for the first time and subsequent times. Open the folder `requires` in `htdocs`, then open the `database.php` file with a text editor. Change the top 2 lines to be what you want, and the 3rd line to be what you specified as the root password earlier in the WAPP installer (you wrote it down, right?).
 
 ```
 $_SESSION['postgres_username'] = 	  'YOUR_USERNAME_HERE'; //This should be a username you will ONLY use in case of database emergencies.
