@@ -1,7 +1,7 @@
 ![CCIDB_Banner](https://user-images.githubusercontent.com/68403205/194215029-76fde9a1-960e-4753-bd92-cd5fd11125a5.png)
 # Installing CCIDB
 
-##Windows 7/8/8.1/10/11
+## Windows 7/8/8.1/10/11
 ---
 Installation of CCIDB can take some time, but the process boils down to:
 
@@ -12,11 +12,11 @@ Installation of CCIDB can take some time, but the process boils down to:
 
 A more detailed guide is available on [this wiki page]().
 
-##Mac
+## Mac
 ---
 Same as above, just with the Mac installer instead of the Windows one.
 
-##Linux
+## Linux
 ---
 Depending on your distro, you may have a number of options for installation. Substitute `apt` with your distro's package manager if need be, and install all of the following:
 
