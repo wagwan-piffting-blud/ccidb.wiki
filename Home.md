@@ -10,7 +10,7 @@ Installation of CCIDB can take some time, but the process boils down to:
 3. Download CCIDB's source code.
 4. Install CCIDB on WAPP.
 
-A more detailed guide is available on [this wiki page]().
+A more detailed guide is available on [this wiki page](https://github.com/wagwan-piffting-blud/ccidb/wiki/Windows-Installation).
 
 ## Mac
 ---
