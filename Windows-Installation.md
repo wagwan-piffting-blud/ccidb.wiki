@@ -5,14 +5,9 @@ We will start by visiting [Bitnami's WAPP installer page](https://bitnami.com/st
 ![Screenshot_23](https://user-images.githubusercontent.com/68403205/194708248-38257399-0cb4-4c9b-a2ec-dfb9f6e873d8.png)
 ![Screenshot_25](https://user-images.githubusercontent.com/68403205/194708246-f827fe89-ee4b-45b3-88a0-480ec2a1c871.png)
 
-Once downloaded, run it and click "Next". Choose a location to install to (in this case I used `C:\Users\(username)\Documents\wapp`), then choose a PostgreSQL root password. **MAKE SURE TO WRITE THIS PASSWORD DOWN, YOU WILL NEED IT LATER!** Next, UNCHECK "Launch wappstack in the cloud with Bitnami", and click next once more. The installation will take between 5-10 minutes depending on your machine's hardware. You may see a window asking you to allow Apache HTTP server through the Windows Firewall, please allow it. Once installation is complete, UNCHECK "Launch WAPP packaged by Bitnami", and close the installer by clicking "Finish".
+Once downloaded, run it and click "Next". Choose a location to install to (in this case I used `C:\Users\(username)\Documents\wapp`), then choose a PostgreSQL root password. **MAKE SURE TO WRITE THIS PASSWORD DOWN, YOU WILL NEED IT LATER!** Next, UNCHECK "Launch wappstack in the cloud with Bitnami", and click next once more. The installation will take between 5-10 minutes depending on your machine's hardware. You may see a window asking you to allow Apache HTTP server through the Windows Firewall, please allow it. Once installation is complete, UNCHECK "Launch WAPP packaged by Bitnami", and close the installer by clicking "Finish". The process is also shown in image form below:
 
-![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708062-b19c154e-b664-4211-a095-27060b285bfe.png)
-![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708060-e43afa82-af87-4828-83b2-74de3b53a56b.png)
-![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708059-210e60e4-08dd-4694-a8b9-8837d41702fd.png)
-![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708058-6d94304a-3a58-42c3-90e3-de047a2550e3.png)
-![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708055-c0b51881-0aef-4a2d-8f69-a0ac04d823a7.png)
-![Bitnami WAPP Installer](https://user-images.githubusercontent.com/68403205/194708053-3e83035e-88fa-4b80-8bd6-6275b5e7aa48.png)
+![WAPP Installer Steps](https://user-images.githubusercontent.com/68403205/194794455-4b971c86-1349-4a98-a439-31442ae351ba.png)
 
 Now it is time to download the source code for CCIDB. Make sure you download and save it to a folder named "ccidb_source" in the main WAPP directory!
 
