@@ -5,16 +5,17 @@
 ---
 Installation of CCIDB can take some time, but the process boils down to:
 
-1. Download WAPP.
-2. Install WAPP.
-3. Download CCIDB's source code.
-4. Install CCIDB on WAPP.
+1. Download Laragon.
+2. Install Laragon.
+3. Make some changes to Laragon's settings.
+4. Download CCIDB's source code.
+5. Install CCIDB into Laragon.
 
 A more detailed guide is available on [this wiki page](https://github.com/wagwan-piffting-blud/ccidb/wiki/Windows-Installation).
 
 ## Mac
 ---
-Same as above, just with the Mac installer instead of the Windows one.
+Sadly, Laragon does not have a Mac installer that I can tell, so to the Mac users out there, I am not able to find a solution to installing CCIDB on Mac for the time being. Sorry!
 
 ## Linux
 ---
