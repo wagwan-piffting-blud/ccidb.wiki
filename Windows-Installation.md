@@ -1,45 +1,41 @@
 # Windows Installation
 ---
-We will start by visiting [Bitnami's WAPP installer page](https://bitnami.com/stack/wapp/installer). Once there, click on the orange download link for the latest version, and then the installer will download.
+We will start by visiting [Laragon's download page](https://laragon.org/download/) and downloading the "Full" version of Laragon. Depending on your internet connection and other factors, this may take a while.
 
-![Screenshot_23](https://user-images.githubusercontent.com/68403205/194708248-38257399-0cb4-4c9b-a2ec-dfb9f6e873d8.png)
-![Screenshot_25](https://user-images.githubusercontent.com/68403205/194708246-f827fe89-ee4b-45b3-88a0-480ec2a1c871.png)
+![Laragon Download Page](https://user-images.githubusercontent.com/68403205/222380157-3bcb4e9d-cdda-4475-924a-0a5a16712331.png)
 
-Once downloaded, run it and click "Next". Choose a location to install to (in this case I used `C:\Users\(username)\Documents\wapp`), then choose a PostgreSQL root password. **MAKE SURE TO WRITE THIS PASSWORD DOWN, YOU WILL NEED IT LATER!** Next, UNCHECK "Launch wappstack in the cloud with Bitnami", and click next once more. The installation will take between 5-10 minutes depending on your machine's hardware. You may see a window asking you to allow Apache HTTP server through the Windows Firewall, please allow it. Once installation is complete, UNCHECK "Launch WAPP packaged by Bitnami", and close the installer by clicking "Finish". The process is also shown in image form below:
+Next, follow the instructions for Laragon's installer. It's pretty self-explanatory, but if in doubt, leave it alone and click "next". Once done, leave "Open Laragon" checked and click Finish.
 
-![WAPP Installer Steps](https://user-images.githubusercontent.com/68403205/194794455-4b971c86-1349-4a98-a439-31442ae351ba.png)
+Now, we need to change some things about Laragon before we proceed. We need to first enable the two `pgsql` extensions for PHP so that we can talk to the database. Click Menu in the top left corner of the Laragon window, then hover over PHP, then Extensions, then click `pdo_pgsql`. Repeat this process once more for the similarly named `pgsql` extension.
 
-Now it is time to download the source code for CCIDB. Make sure you download and save it to a folder named "ccidb_source" in the main WAPP directory!
+Then comes installing PostgreSQL, which is made easy by the Quick Add menu. Click Menu > Tools > Quick Add > postgresql-14. Wait for the window that pops up to close. You will get a desktop notification telling you installation is complete once you do this. Please note that this is a **required step**! CCIDB will NOT work without PostgreSQL installed!
 
-![Download ZIP button](https://user-images.githubusercontent.com/68403205/194708028-e4509db3-b5d6-4a45-9f2d-45e19d1bb99e.png)
+Now comes downloading the code for CCIDB so we can put it into Laragon to run. Make sure you download the code from the "Releases" tab on the side of the main GitHub page! Also, make sure you are using the latest release (tagged with a green "Latest" label), as only the latest release is supported for bug reports and feature requests.
 
-Now, download and run [this convenience batch script](https://github.com/wagwan-piffting-blud/ccidb/blob/main/wapp.bat) to take care of some necessary tasks.
+![GitHub homepage](https://user-images.githubusercontent.com/68403205/222386348-1cb8dc4d-48cb-41e3-bf96-3c3ff5882f5a.png)
 
-We now need to change out the credentials we will use for accessing the databases for the first time and subsequent times. Open the folder `requires` in `htdocs`, then open the `database.php` file with a text editor. Change the top 2 lines to be what you want, and the 3rd line to be what you specified as the root password earlier in the WAPP installer (you wrote it down, right?).
+![Releases page](https://user-images.githubusercontent.com/68403205/222386532-4f254642-e29a-4078-8e6e-88c8103000bd.png)
+
+Next, extract the contents of the folder "ccidb_source" into the Laragon "www" folder. You can click the "root" button in Laragon to get to the www folder very quickly and easily.
+
+We now need to change out the credentials we will use for accessing the database in case of emergencies. Open the folder `requires` in `www`, then open the `database.php` file with a text editor. Change the top 2 lines to be what you want your PostgreSQL credentials to be.
 
 ```
-$_SESSION['postgres_username'] = 	  'YOUR_USERNAME_HERE'; //This should be a username you will ONLY use in case of database emergencies.
-$_SESSION['postgres_password'] = 	  'YOUR_PASSWORD_HERE'; //This should be a password you will ONLY use in case of database emergencies.
-$_SESSION['pgsql_start_password'] =       'YOUR_PGSQL_PASS_HERE'; //This is the "root" password you wrote down earlier.
+$_SESSION['postgres_username'] = 	  'YOUR_DIFFERENT_USERNAME_HERE'; //This should be a username you will ONLY use in case of database emergencies.
+$_SESSION['postgres_password'] = 	  'YOUR_DIFFERENT_PASSWORD_HERE'; //This should be a password you will ONLY use in case of database emergencies.
 ```
 
-For example, if I want "wagwan" to be my username, and "piffting" to be my password, and I entered "R00tPswD!" in the WAPP installer, those lines would look like this:
+For example, if I want "wagwan" to be my username, and "piffting" to be my password, those lines above would look like this:
 
 ```
 $_SESSION['postgres_username'] = 	  'wagwan';
 $_SESSION['postgres_password'] = 	  'piffting';
-$_SESSION['pgsql_start_password'] =       'R00tPswD!';
 ```
 
-Make sure you save your changes! Now, we are ready to finally run CCIDB for the first time.
-
-Launch the file `manager-windows.exe` in the main WAPP directory as an admin, click the "Manage Servers" tab, then "Restart All" at the bottom. Wait for them to say "Running", then click back to the "Welcome" screen, and finally click "Go to Application".
-
-![Bitnami WAPP Manager](https://user-images.githubusercontent.com/68403205/194708177-f99d156e-a2df-4f12-b7de-06f274c98658.png)
-![Bitnami WAPP Manager](https://user-images.githubusercontent.com/68403205/194708176-db53c84a-e0ba-47c2-bbc5-6c91ea952391.png)
+Make sure you save your changes! Now, we are ready to finally run CCIDB for the first time. Just click the "Start All" button in Laragon, accept any Windows Firewall prompts that may pop up, and finally click the "Web" button.
 
 If you see the following screen, you should be good to go!
 
 ![Initializer Screen](https://user-images.githubusercontent.com/68403205/194707991-70394222-0dd5-4604-b58b-80e95466a409.png)
 
-If for whatever reason you do NOT see the above screen, make an issue on the repo and I will look into it. Otherwise, click the word "initializer", fill out the details, and click "Proceed". If all goes well, you will be able to log in and use CCIDB right away.
+If for whatever reason you do NOT see the above screen, or if after filling in your details and clicking "Proceed" you see any errors preventing you from using CCIDB, make an issue on the repo and I will look into it.
